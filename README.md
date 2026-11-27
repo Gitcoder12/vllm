@@ -116,3 +116,9 @@ If you use vLLM for your research, please cite our [paper](https://arxiv.org/abs
 - Serving concurrent chat requests with continuous batching
 - Sharing KV-cache memory across sequences with PagedAttention
 - Streaming generated tokens through an OpenAI-compatible API
+
+---
+
+## Repository navigation
+
+[Alphabetical file index](FILE_INDEX.md)
